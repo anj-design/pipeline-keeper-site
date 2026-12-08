@@ -1,0 +1,6 @@
+# The site lives in the "pipeline-keeper-site 2" subfolder: plain static HTML
+# plus a small dependency-free Node script that renders content/blog/*.md
+# (edited via Decap CMS at /admin) into blog/*.html and blog/posts.json.
+[build]
+  command = "cd 'pipeline-keeper-site 2' && node build-blog.js"
+  publish = "pipeline-keeper-site 2"
