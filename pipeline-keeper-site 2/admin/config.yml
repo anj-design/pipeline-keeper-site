@@ -1,0 +1,19 @@
+backend:
+  name: github
+  repo: anj-design/pipeline-keeper-site
+  branch: main
+media_folder: "images/blog"
+public_folder: "/images/blog"
+collections:
+  - name: blog
+    label: Blog posts
+    label_singular: Blog post
+    folder: content/blog
+    create: true
+    extension: md
+    slug: "{{slug}}"
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Date, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: Short summary (shows on the home page), name: excerpt, widget: text }
+      - { label: Post, name: body, widget: markdown }
