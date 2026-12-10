@@ -124,7 +124,7 @@ section{padding:90px 0}
 .price{display:flex;flex-direction:column}
 .price .amt{font-family:'Space Grotesk';font-size:42px;font-weight:700;margin:14px 0 2px}
 .price .mo{color:var(--muted);font-size:14px;margin-bottom:18px}
-.price ul{list-style:none;color:var(--muted);font-size:14.5px;display:grid;gap:10px;margin-bottom:26px}
+.price ul{margin-top:18px;list-style:none;color:var(--muted);font-size:14.5px;display:grid;gap:10px;margin-bottom:26px}
 .price li::before{content:"✓";color:var(--green);margin-right:10px;font-weight:700}
 .price .btn{margin-top:auto;justify-content:center}
 .featured{border-color:rgba(29,255,143,.55);box-shadow:0 20px 80px -30px rgba(29,255,143,.35)}
@@ -174,7 +174,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
     <a class="logo" href="#top"><i></i>Pipeline Keeper</a>
     <div class="links">
       <a href="#how">How it works</a>
-      <a href="#pricing">Pricing</a>
+      <a href="#packages">Packages</a>
       <a href="#blog">Blog</a>
       <a href="#about">About</a>
     </div>
@@ -228,7 +228,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
           <span class="num">PLAN 01</span>
           <h3>New Lead Response</h3>
           <p>A text and an email go out within minutes of a new lead, and a follow-up task lands on your list. The first reply is the one that wins the lead.</p>
-          <div class="pprice"><b>Pick it in any package</b><span>from $497 setup + $47/mo</span></div>
+          <div class="pprice"><b>Pick it in any package</b></div>
         </div>
       </article>
       <article class="prow reveal">
@@ -238,7 +238,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
           <span class="num">PLAN 02</span>
           <h3>Pipeline Mover</h3>
           <p>Leads are sorted hot, warm and cold by how they engage, and the next plan starts on its own. Nothing sits in your pipeline unworked.</p>
-          <div class="pprice"><b>Pick it in any package</b><span>from $497 setup + $47/mo</span></div>
+          <div class="pprice"><b>Pick it in any package</b></div>
         </div>
       </article>
       <article class="prow reveal">
@@ -248,7 +248,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
           <span class="num">PLAN 03</span>
           <h3>Under Contract Updates</h3>
           <p>Clients get a clear update at each step to closing, and key dates become tasks instead of things you have to remember.</p>
-          <div class="pprice"><b>Pick it in any package</b><span>from $497 setup + $47/mo</span></div>
+          <div class="pprice"><b>Pick it in any package</b></div>
         </div>
       </article>
       <article class="prow reveal">
@@ -258,7 +258,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
           <span class="num">PLAN 04</span>
           <h3>Past Client Nurture</h3>
           <p>Closed clients get check-ins on a schedule, so you stay in their mind long after closing, with no extra effort from you.</p>
-          <div class="pprice"><b>Pick it in any package</b><span>from $497 setup + $47/mo</span></div>
+          <div class="pprice"><b>Pick it in any package</b></div>
         </div>
       </article>
       <article class="prow reveal">
@@ -268,7 +268,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
           <span class="num">PLAN 05</span>
           <h3>Sphere Touches</h3>
           <p>Your sphere hears from you all year, not just at closing, so when someone needs an agent, you're the one they think of.</p>
-          <div class="pprice"><b>Pick it in any package</b><span>from $497 setup + $47/mo</span></div>
+          <div class="pprice"><b>Pick it in any package</b></div>
         </div>
       </article>
     </div>
@@ -276,35 +276,32 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
   </div>
 </section>
 
-<section id="pricing">
+<section id="packages">
   <div class="wrap">
     <div class="head reveal">
-      <span class="eyebrow">Pricing</span>
-      <h2>Pay once to build it. Small monthly fee to keep it sharp.</h2>
-      <p>Launch pricing. I'll recommend the right option after we look at your CRM together.</p>
+      <span class="eyebrow">Packages</span>
+      <h2>Pick the package that fits your pipeline.</h2>
+      <p>I'll recommend the right option after we look at your CRM together.</p>
     </div>
     <div class="grid g3">
       <div class="card price reveal">
         <h3>Foundation</h3>
-        <div class="amt">$497</div><div class="mo">setup + $47 / month</div>
         <ul><li>Choose 2 plans from the menu of 5</li><li>Built and tested in your CRM</li><li>Monthly upkeep</li></ul>
         <a class="btn btn-ghost book-link" href="#audit">Start with an audit</a>
       </div>
       <div class="card price featured reveal">
         <span class="tag">Recommended</span>
         <h3 style="margin-top:14px">Full Pipeline</h3>
-        <div class="amt">$997</div><div class="mo">setup + $97 / month</div>
         <ul><li>Choose 3 of the 5 plans</li><li>Built and tested in your CRM</li><li>Monthly upkeep</li></ul>
         <a class="btn btn-primary book-link" href="#audit">Start with an audit</a>
       </div>
       <div class="card price reveal">
         <h3>Managed</h3>
-        <div class="amt">$1,497</div><div class="mo">setup + $297 / month</div>
         <ul><li>Starts with 3 plans</li><li>The rest added over time</li><li>Ongoing management</li></ul>
         <a class="btn btn-ghost book-link" href="#audit">Start with an audit</a>
       </div>
     </div>
-    <p class="note">Command Center dashboard add-on: +$997.</p>
+    <p class="note">Command Center dashboard available as an add-on.</p>
 
     <div class="head reveal" style="margin-top:80px">
       <span class="eyebrow">Add-ons</span>
